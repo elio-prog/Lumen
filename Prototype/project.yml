@@ -1,0 +1,23 @@
+name: LumenPrototype
+options:
+  bundleIdPrefix: local.lumen
+  deploymentTarget:
+    macOS: "26.0"
+packages:
+  VLCKit:
+    url: https://github.com/videolan/vlckit
+    exactVersion: 4.0.0-b1
+targets:
+  LumenPrototype:
+    type: application
+    platform: macOS
+    sources: [Sources]
+    dependencies:
+      - package: VLCKit
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        ARCHS: arm64
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO

@@ -1,0 +1,7 @@
+{ "fill" : { "solid" : "srgb:0.00000,0.00000,0.00000,1.00000" },
+  "groups" : [ { "specular" : false, "layers" : [
+    { "image-name" : "core.svg", "name" : "core", "glass" : false, "fill" : { "solid" : "srgb:1.00000,1.00000,1.00000,1.00000" } },
+    { "image-name" : "halo1.svg", "name" : "halo proche", "opacity" : 0.32, "glass" : false, "fill" : { "solid" : "srgb:1.00000,1.00000,1.00000,1.00000" } },
+    { "image-name" : "halo0.svg", "name" : "halo lointain", "opacity" : 0.16, "glass" : false, "fill" : { "solid" : "srgb:1.00000,1.00000,1.00000,1.00000" } } ],
+    "shadow" : { "kind" : "none", "opacity" : 0 }, "translucency" : { "enabled" : false, "value" : 0.5 } } ],
+  "supported-platforms" : { "squares" : [ "macOS" ] } }
